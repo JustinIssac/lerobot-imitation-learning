@@ -443,7 +443,7 @@ class SimpleEnv:
                 [
                     0.0,
                     self.joint_mins[1],   # shoulder_lift at clockwise limit
-                    self.joint_maxs[2],   # elbow_flex at anti-clockwise limit
+                    0.0,   # elbow_flex at middle of range
                     np.pi / 2,            # wrist_flex 90°
                     0.0,                  # wrist_roll
                 ],
@@ -774,9 +774,9 @@ class SimpleEnv:
             dpos += np.array([0.0,-0.007,0.0])  # Left (-Y)
         if self._key_is_down(glfw.KEY_D):
             dpos += np.array([0.0,0.007,0.0])  # Right (+Y)
-        if self._key_is_down(glfw.KEY_R):
+        if self._key_is_down(glfw.KEY_E):
             dpos += np.array([0.0,0.0,0.007])  # Up (+Z)
-        if self._key_is_down(glfw.KEY_F):
+        if self._key_is_down(glfw.KEY_Q):
             dpos += np.array([0.0,0.0,-0.007])  # Down (-Z)
         if self._key_is_down(glfw.KEY_Q):
             drot = rotation_matrix(angle=0.1 * 0.3, direction=[0.0, 0.0, 1.0])[:3, :3]  # Yaw left
@@ -960,9 +960,9 @@ class SimpleEnv:
             dq[3] -= joint_vel  # Wrist flex down
         
         # RF: Control elbow
-        if self._key_is_down(glfw.KEY_R):
+        if self._key_is_down(glfw.KEY_E):
             dq[2] += joint_vel  # Elbow flex up
-        if self._key_is_down(glfw.KEY_F):
+        if self._key_is_down(glfw.KEY_Q):
             dq[2] -= joint_vel  # Elbow flex down
         
         # LEFT/RIGHT: Control wrist roll

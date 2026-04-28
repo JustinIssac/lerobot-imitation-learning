@@ -100,4 +100,8 @@ configs/smolvla_so101.yaml
 notebooks/5.language_env.ipynb
 notebooks/6.visualize_data.ipynb
 notebooks/7.pi0.ipynb
-notebooks/8.smolvla.ipynb
+notebooks/8.smolvla.ipynbdata/
+checkpoints/
+.venv/
+*.pyc
+__pycache__/

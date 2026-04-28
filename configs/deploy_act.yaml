@@ -1,9 +1,7 @@
 xml_path: ./asset/scene_so101_y.xml
-checkpoint: ./checkpoints/act_y
-dataset_root: ./data/demo_data_so101
-# Hugging Face repo id for the *dataset* (must be uploaded with `--repo-type dataset`).
-# From your screenshot, this is: `BrianMIR1/EE5108_batch_sim`.
-dataset_repo_id: BrianMIR1/EE5108_batch_sim
+checkpoint: ./checkpoints/act_so101_sim/checkpoints/last/pretrained_model
+dataset_root: ./data/so101_scripted_40
+dataset_repo_id: Inoruske/so101_scripted_40
 pick_body_name: body_obj_block_2
 place_body_name: body_obj_bin
 task: Put blue block in the bin
@@ -11,14 +9,12 @@ hz: 20
 seed: 0
 device: auto
 image_size: 256
-
-# Spawn sampling bounds for deploy resets
-spawn_x_min: 0.21
-spawn_x_max: 0.27
-spawn_y_min: 0.04
-spawn_y_max: 0.16
+spawn_x_min: 0.15
+spawn_x_max: 0.35
+spawn_y_min: -0.10
+spawn_y_max: 0.18
 spawn_z_min: 0.815
 spawn_z_max: 0.815
-spawn_min_dist: 0.01
+spawn_min_dist: 0.04
 spawn_xy_margin: 0.0
 spawn_fallback_min_dist: 0.1

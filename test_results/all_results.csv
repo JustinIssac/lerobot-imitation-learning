@@ -1,0 +1,6 @@
+checkpoint,trial,success,failure_mode,elapsed_seconds,return_code,timestamp
+040000,1,False,timeout,120.32,-1,2026-03-30T11:36:52.519671
+040000,2,False,timeout,120.3,-1,2026-03-30T11:38:54.823775
+040000,3,False,timeout,120.31,-1,2026-03-30T11:40:57.131510
+040000,4,False,timeout,120.22,-1,2026-03-30T11:42:59.350525
+040000,5,False,timeout,120.3,-1,2026-03-30T11:45:01.652844

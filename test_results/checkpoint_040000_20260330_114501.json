@@ -1,0 +1,47 @@
+{
+  "checkpoint": "040000",
+  "num_trials": 5,
+  "timestamp": "2026-03-30T11:34:52.202914",
+  "results": [
+    {
+      "trial": 1,
+      "success": false,
+      "failure_mode": "timeout",
+      "elapsed_seconds": 120.32,
+      "return_code": -1,
+      "timestamp": "2026-03-30T11:36:52.519671"
+    },
+    {
+      "trial": 2,
+      "success": false,
+      "failure_mode": "timeout",
+      "elapsed_seconds": 120.3,
+      "return_code": -1,
+      "timestamp": "2026-03-30T11:38:54.823775"
+    },
+    {
+      "trial": 3,
+      "success": false,
+      "failure_mode": "timeout",
+      "elapsed_seconds": 120.31,
+      "return_code": -1,
+      "timestamp": "2026-03-30T11:40:57.131510"
+    },
+    {
+      "trial": 4,
+      "success": false,
+      "failure_mode": "timeout",
+      "elapsed_seconds": 120.22,
+      "return_code": -1,
+      "timestamp": "2026-03-30T11:42:59.350525"
+    },
+    {
+      "trial": 5,
+      "success": false,
+      "failure_mode": "timeout",
+      "elapsed_seconds": 120.3,
+      "return_code": -1,
+      "timestamp": "2026-03-30T11:45:01.652844"
+    }
+  ]
+}
